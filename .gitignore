@@ -1,1 +1,3 @@
 *.json
+/bybit-trading-volume
+/bybit-trading-volume.exe

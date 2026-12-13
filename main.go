@@ -25,7 +25,6 @@ import (
 const (
 	//wsURL            = "wss://stream.bybit.com/v5/public/spot"      // Mainnet WebSocket endpoint for spot
 	symbol = "GRASSUSDT" // Symbol to subscribe to
-	//proxyURLStr      = "http://user207151:pe17rz@31.59.35.232:5919" // Set your proxy URL here
 	symbol_short     = "GRASS"
 	TargetCommission = 20    // Target cumulative commission in USD
 	CommissionRate   = 0.001 // Commission rate (e.g., 0.1%)
